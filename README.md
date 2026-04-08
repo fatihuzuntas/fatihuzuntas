@@ -90,8 +90,12 @@ Yazilim mimarileri ve backend sistemleri uzerine odaklanmis **Full Stack Develop
 ### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"/> GitHub Istatistikleri
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-fatihuzuntas.vercel.app/api?username=fatihuzuntas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats-fatihuzuntas.vercel.app/api/top-langs/?username=fatihuzuntas&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <a href="https://github.com/fatihuzuntas">
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fatihuzuntas&theme=tokyonight" alt="GitHub Stats"/>
+  </a>
+  <a href="https://github.com/fatihuzuntas">
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fatihuzuntas&theme=tokyonight" alt="Top Languages"/>
+  </a>
 </div>
 
 <div align="center">
