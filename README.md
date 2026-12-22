@@ -77,7 +77,7 @@ Yazilim mimarileri ve backend sistemleri uzerine odaklanmis **Full Stack Develop
 
 - **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)**: a Rust CLI that ports a function to Anthropic's Rattle, replays it against the original and has its contracts proved. On [crates.io](https://crates.io/crates/rattle-anything), with [starter issues](https://github.com/fatihuzuntas/rattle-anything/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) for new contributors.
 - **[meanval-ofis](https://github.com/fatihuzuntas/meanval-ofis)**: a macOS desktop office for small web agencies, staffed by AI agents.
-- Merged in other projects: a Turkish grammar fix in [pagy](https://github.com/ddnexus/pagy/pull/952), and redirect handling, clearer reports and a static hosting guide in [is-agent-ready](https://github.com/erkamyaman/is-agent-ready/pulls?q=is%3Apr+is%3Amerged+author%3Afatihuzuntas).
+- Merged in other projects: translation fixes in [Spree](https://github.com/spree/spree/pull/15696), [FreshRSS](https://github.com/FreshRSS/FreshRSS/pull/9876), [SurveyJS](https://github.com/surveyjs/survey-library/pull/12610) and [pagy](https://github.com/ddnexus/pagy/pull/952), and code fixes in [rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3Afatihuzuntas) and [is-agent-ready](https://github.com/erkamyaman/is-agent-ready/pulls?q=is%3Apr+is%3Amerged+author%3Afatihuzuntas).
 - I also send fixes to other open source projects: [all pull requests](https://github.com/search?q=is%3Apr+author%3Afatihuzuntas+-user%3Afatihuzuntas+is%3Apublic&type=pullrequests).
 
 ---
