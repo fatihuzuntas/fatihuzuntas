@@ -77,7 +77,7 @@ Yazilim mimarileri ve backend sistemleri uzerine odaklanmis **Full Stack Develop
 
 - **[rattle-anything](https://github.com/fatihuzuntas/rattle-anything)**: a Rust CLI that ports a function to Anthropic's Rattle, replays it against the original and has its contracts proved. On [crates.io](https://crates.io/crates/rattle-anything), with [starter issues](https://github.com/fatihuzuntas/rattle-anything/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) for new contributors.
 - **[meanval-ofis](https://github.com/fatihuzuntas/meanval-ofis)**: a macOS desktop office for small web agencies, staffed by AI agents.
-- I also send fixes to the projects I use: [all pull requests](https://github.com/search?q=is%3Apr+author%3Afatihuzuntas+-user%3Afatihuzuntas+is%3Apublic&type=pullrequests).
+- I also send fixes to other open source projects: [all pull requests](https://github.com/search?q=is%3Apr+author%3Afatihuzuntas+-user%3Afatihuzuntas+is%3Apublic&type=pullrequests).
 
 ---
 
